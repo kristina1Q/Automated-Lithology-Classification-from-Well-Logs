@@ -1,6 +1,7 @@
 # 测井岩性识别深度学习项目
 
 本项目用于基于测井曲线进行岩性识别预测。
+数据集参考：https://github.com/bolgebrygg/Force-2020-Machine-Learning-competition
 
 ## 目录结构
 
