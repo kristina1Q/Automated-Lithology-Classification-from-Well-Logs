@@ -23,8 +23,8 @@
 
 ## 可视化内容
 
-- **CV任务风格的预测图 (剖面叠加)**：执行`evaluate.py`后将生成 `profile_overlay.png`。该图模拟了计算机视觉中实例分割(断层检测)覆盖图的做法，我们将预测测井相作为背景颜色直接填涂在原始曲线后边，使得错误与正确一目了然。
-- **NLP任务风格的Attention图**：执行`evaluate.py`后将生成 `attention_heatmap.png`。直观显示了模型在长度为window_size的时间窗内提取前后测井关联特征时的“关注点”。
+- **CV任务风格的预测图 (剖面叠加)**：执行`evaluate.py`后将生成 `profile_overlay.png`。该图模拟了计算机视觉中实例分割(断层检测)覆盖图的做法，将预测测井相作为背景颜色直接填涂在原始曲线后边，使得错误与正确一目了然。
+- **NLP任务风格的Attention图**：执行`evaluate.py`后将生成 `attention_heatmap.png`。直观显示了模型在长 度为window_size的时间窗内提取前后测井关联特征时的“关注点”。
 
 ## 运行方法
 
